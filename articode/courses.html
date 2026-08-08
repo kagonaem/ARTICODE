@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <link rel="icon" type="image/png" href="icon/icon.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الكورسات | ARTICODE</title>
+    <meta name="description" content="تصفح كل مسارات ARTICODE: تطوير الويب، تطبيقات الموبايل، التصميم الجرافيكي، مونتاج الفيديو، تحليل البيانات، الأمن السيبراني والذكاء الاصطناعي.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22 fill=%22%2322e0ff%22>&lt;/&gt;</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div id="loader">
+        <div class="loader-mark">&lt;ARTICODE/&gt;</div>
+        <div class="loader-bar"><span></span></div>
+    </div>
+
+    <canvas id="bg-canvas"></canvas>
+    <div class="bg-vignette"></div>
+
+    <header class="nav">
+        <div class="container nav-inner">
+            <a href="index.html" class="brand">&lt;CODE<span class="dot">.</span>ARTI&gt;</a>
+            <nav class="nav-links">
+                <a href="index.html">الرئيسية</a>
+                <a href="courses.html">الكورسات</a>
+                <a href="portfolio.html">أعمالنا</a>
+                <a href="about.html">من نحن</a>
+                <a href="contact.html">تواصل معنا</a>
+            </nav>
+            <div class="nav-cta">
+                <a href="index.html#register" class="btn btn-primary">سجّل الآن</a>
+                <button class="nav-toggle" aria-label="القائمة"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero container" data-aos="fade-up">
+            <div class="eyebrow">المسارات التدريبية</div>
+            <h1>كل مسار له <span class="grad-text">هدف واضح</span> في سوق الشغل</h1>
+            <p class="lede">اختار المسار المناسب لمرحلتك — كل كورس مبني على مشاريع عملية ومتابعة مباشرة من مدربين شغالين في المجال.</p>
+        </section>
+
+        <section class="section" style="padding-top:20px">
+            <div class="container grid grid-3">
+
+                <div class="card glass" data-aos="fade-up">
+                    <div class="icon"><i class="fa-solid fa-code"></i></div>
+                    <span class="tag">مبتدئ → متقدم</span>
+                    <h3>تطوير الويب</h3>
+                    <p>HTML5, CSS3, JavaScript, ثم React وبناء تطبيقات ويب متكاملة متصلة بقواعد بيانات حقيقية.</p>
+                    <div class="meta"><span><i class="fa-regular fa-clock"></i>12 أسبوع</span><span><i class="fa-solid fa-laptop-code"></i>أونلاين</span></div>
+                    <a href="index.html#register" class="card-link">التسجيل في المسار <i class="fa-solid fa-arrow-left"></i></a>
+                </div>
+
+                <div class="card glass" data-aos="fade-up" data-aos-delay="100">
+                    <div class="icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                    <span class="tag">مبتدئ → متقدم</span>
+                    <h3>تطوير تطبيقات الموبايل</h3>
+                    <p>بناء تطبيقات Android و iOS بلغة واحدة (Dart/Flutter) من الفكرة لحد النشر على المتاجر.</p>
+                    <div class="meta"><span><i class="fa-regular fa-clock"></i>10 أسابيع</span><span><i class="fa-solid fa-laptop-code"></i>أونلاين</span></div>
+                    <a href="index.html#register" class="card-link">التسجيل في المسار <i class="fa-solid fa-arrow-left"></i></a>
+                </div>
+
+                <div class="card glass" data-aos="fade-up" data-aos-delay="200">
+                    <div class="icon"><i class="fa-solid fa-pen-nib"></i></div>
+                    <span class="tag">مبتدئ → متوسط</span>
+                    <h3>التصميم الجرافيكي وUI/UX</h3>
+                    <p>مبادئ التصميم، هوية بصرية، وتصميم واجهات تطبيقات وويب جاهزة للتنفيذ.</p>
+                    <div class="meta"><span><i class="fa-regular fa-clock"></i>8 أسابيع</span><span><i class="fa-solid fa-laptop-code"></i>أونلاين</span></div>
+                    <a href="index.html#register" class="card-link">التسجيل في المسار <i class="fa-solid fa-arrow-left"></i></a>
+                </div>
+
+                <div class="card glass" data-aos="fade-up">
+                    <div class="icon"><i class="fa-solid fa-film"></i></div>
+                    <span class="tag">مبتدئ → متوسط</span>
+                    <h3>مونتاج الفيديو وموشن جرافيك</h3>
+                    <p>مونتاج احترافي، تصحيح ألوان، وحركة رسوم بسيطة لمحتوى السوشيال ميديا والإعلانات.</p>
+                    <div class="meta"><span><i class="fa-regular fa-clock"></i>6 أسابيع</span><span><i class="fa-solid fa-laptop-code"></i>أونلاين</span></div>
+                    <a href="index.html#register" class="card-link">التسجيل في المسار <i class="fa-solid fa-arrow-left"></i></a>
+                </div>
+
+                <div class="card glass" data-aos="fade-up" data-aos-delay="100">
+                    <div class="icon"><i class="fa-solid fa-chart-line"></i></div>
+                    <span class="tag">متوسط</span>
+                    <h3>تحليل البيانات (Data Science)</h3>
+                    <p>Python, Pandas, وتصور البيانات وبناء نماذج تحليل تدعم قرارات حقيقية.</p>
+                    <div class="meta"><span><i class="fa-regular fa-clock"></i>10 أسابيع</span><span><i class="fa-solid fa-laptop-code"></i>أونلاين</span></div>
+                    <a href="index.html#register" class="card-link">التسجيل في المسار <i class="fa-solid fa-arrow-left"></i></a>
+                </div>
+
+                <div class="card glass" data-aos="fade-up" data-aos-delay="200">
+                    <div class="icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <span class="tag">متوسط → متقدم</span>
+                    <h3>الأمن السيبراني والذكاء الاصطناعي</h3>
+                    <p>أساسيات حماية الأنظمة والشبكات، وأساسيات الذكاء الاصطناعي وتطبيقاته العملية.</p>
+                    <div class="meta"><span><i class="fa-regular fa-clock"></i>10 أسابيع</span><span><i class="fa-solid fa-laptop-code"></i>أونلاين</span></div>
+                    <a href="index.html#register" class="card-link">التسجيل في المسار <i class="fa-solid fa-arrow-left"></i></a>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="section" style="padding-top:0">
+            <div class="container">
+                <div class="glass" style="padding:50px; text-align:center;" data-aos="fade-up">
+                    <h2 style="margin-bottom:14px;">مش متأكد تختار أي مسار؟</h2>
+                    <p class="lede" style="margin-inline:auto; margin-bottom:26px;">قولنا اهتماماتك وهنساعدك تحدد المسار المناسب ليك في مكالمة قصيرة.</p>
+                    <a href="contact.html" class="btn btn-primary">كلمنا دلوقتي <i class="fa-solid fa-arrow-left"></i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer-inc"></footer>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/footer.js"></script>
+</body>
+
+</html>

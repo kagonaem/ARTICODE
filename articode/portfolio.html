@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <link rel="icon" type="image/png" href="icon/icon.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أعمالنا | ARTICODE</title>
+    <meta name="description" content="مشاريع تخرج طلاب ARTICODE في تطوير الويب، تطبيقات الموبايل، التصميم، والفيديو.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22 fill=%22%2322e0ff%22>&lt;/&gt;</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .p-thumb.c1 {
+            background: linear-gradient(135deg, #0aa8c7, #071018);
+        }
+        
+        .p-thumb.c2 {
+            background: linear-gradient(135deg, #22e0ff, #0d1b22);
+        }
+        
+        .p-thumb.c3 {
+            background: linear-gradient(135deg, #0a4a57, #0a0e14);
+        }
+        
+        .p-thumb.c4 {
+            background: linear-gradient(135deg, #123241, #050708);
+        }
+        
+        .p-thumb.c5 {
+            background: linear-gradient(135deg, #0e2530, #101820);
+        }
+        
+        .p-thumb.c6 {
+            background: linear-gradient(135deg, #155e75, #08131a);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="loader">
+        <div class="loader-mark">&lt;ARTICODE/&gt;</div>
+        <div class="loader-bar"><span></span></div>
+    </div>
+
+    <canvas id="bg-canvas"></canvas>
+    <div class="bg-vignette"></div>
+
+    <header class="nav">
+        <div class="container nav-inner">
+            <a href="index.html" class="brand">&lt;CODE<span class="dot">.</span>ARTI&gt;</a>
+            <nav class="nav-links">
+                <a href="index.html">الرئيسية</a>
+                <a href="courses.html">الكورسات</a>
+                <a href="portfolio.html">أعمالنا</a>
+                <a href="about.html">من نحن</a>
+                <a href="contact.html">تواصل معنا</a>
+            </nav>
+            <div class="nav-cta">
+                <a href="index.html#register" class="btn btn-primary">سجّل الآن</a>
+                <button class="nav-toggle" aria-label="القائمة"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero container" data-aos="fade-up">
+            <div class="eyebrow">أعمال الطلاب</div>
+            <h1>مشاريع خرجت من <span class="grad-text">شغف حقيقي</span></h1>
+            <p class="lede">عينة من مشاريع تخرّج طلاب ARTICODE في مسارات مختلفة — كل مشروع اتبني بمتابعة مدرب متخصص.</p>
+        </section>
+
+        <section class="section" style="padding-top:10px">
+            <div class="container">
+                <div class="filter-bar" data-aos="fade-up">
+                    <button class="active" data-filter="all">الكل</button>
+                    <button data-filter="web">تطوير ويب</button>
+                    <button data-filter="mobile">تطبيقات موبايل</button>
+                    <button data-filter="design">تصميم</button>
+                    <button data-filter="video">فيديو</button>
+                </div>
+
+                <div class="grid grid-3">
+                    <div class="p-card glass" data-category="web" data-aos="fade-up">
+                        <div class="p-thumb c1"><i class="fa-solid fa-laptop-code" style="font-size:2rem;"></i></div>
+                        <div class="p-info">
+                            <span class="tag">تطوير ويب</span>
+                            <h3>منصة حجز مواعيد عيادات</h3>
+                            <p>نظام حجز أونلاين متكامل بلوحة تحكم للطبيب والمريض.</p>
+                        </div>
+                    </div>
+
+                    <div class="p-card glass" data-category="mobile" data-aos="fade-up" data-aos-delay="100">
+                        <div class="p-thumb c2"><i class="fa-solid fa-mobile-screen-button" style="font-size:2rem;"></i></div>
+                        <div class="p-info">
+                            <span class="tag">تطبيق موبايل</span>
+                            <h3>تطبيق توصيل طلبات محلي</h3>
+                            <p>تطبيق Flutter بواجهتين للعميل والمندوب مع تتبع لحظي.</p>
+                        </div>
+                    </div>
+
+                    <div class="p-card glass" data-category="design" data-aos="fade-up" data-aos-delay="200">
+                        <div class="p-thumb c3"><i class="fa-solid fa-pen-nib" style="font-size:2rem;"></i></div>
+                        <div class="p-info">
+                            <span class="tag">هوية بصرية</span>
+                            <h3>هوية بصرية لمقهى ناشئ</h3>
+                            <p>شعار وهوية كاملة ودليل استخدام الألوان والخطوط.</p>
+                        </div>
+                    </div>
+
+                    <div class="p-card glass" data-category="video" data-aos="fade-up">
+                        <div class="p-thumb c4"><i class="fa-solid fa-film" style="font-size:2rem;"></i></div>
+                        <div class="p-info">
+                            <span class="tag">مونتاج</span>
+                            <h3>حملة إعلانية لمتجر إلكتروني</h3>
+                            <p>سلسلة فيديوهات قصيرة للسوشيال ميديا بتصحيح ألوان كامل.</p>
+                        </div>
+                    </div>
+
+                    <div class="p-card glass" data-category="web" data-aos="fade-up" data-aos-delay="100">
+                        <div class="p-thumb c5"><i class="fa-solid fa-cart-shopping" style="font-size:2rem;"></i></div>
+                        <div class="p-info">
+                            <span class="tag">تطوير ويب</span>
+                            <h3>متجر إلكتروني متكامل</h3>
+                            <p>واجهة متجر مع سلة شراء وبوابة دفع وربط مخزون.</p>
+                        </div>
+                    </div>
+
+                    <div class="p-card glass" data-category="mobile" data-aos="fade-up" data-aos-delay="200">
+                        <div class="p-thumb c6"><i class="fa-solid fa-dumbbell" style="font-size:2rem;"></i></div>
+                        <div class="p-info">
+                            <span class="tag">تطبيق موبايل</span>
+                            <h3>تطبيق متابعة تمارين رياضية</h3>
+                            <p>تتبع تمارين وتقدم يومي مع تنبيهات وتحديات أسبوعية.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer-inc"></footer>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/footer.js"></script>
+</body>
+
+</html>

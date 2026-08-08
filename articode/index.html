@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <link rel="icon" type="image/png" href="icon/icon.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARTI.CODE</title>
+    <meta name="description" content="ARTICODE أكاديمية تقنية تقدّم كورسات في تطوير الويب، تطبيقات الموبايل، التصميم، مونتاج الفيديو، تحليل البيانات، الأمن السيبراني والذكاء الاصطناعي. سجّل الآن وابدأ مسارك المهني.">
+    <meta name="keywords" content="ARTICODE, كورسات برمجة, تعلم برمجة اونلاين, تطوير ويب, فلاتر, تصميم جرافيك, مونتاج فيديو, داتا ساينس, أمن سيبراني, ذكاء اصطناعي">
+    <meta property="og:title" content="ARTICODE — نتعلم الكود، نبني المستقبل">
+    <meta property="og:description" content="أكاديمية تقنية عربية لتعليم البرمجة والتصميم والتقنيات الحديثة من الصفر لسوق العمل.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22 fill=%22%2322e0ff%22>&lt;/&gt;</text></svg>">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div id="loader">
+        <div class="loader-mark">&lt;ARTICODE/&gt;</div>
+        <div class="loader-bar"><span></span></div>
+    </div>
+
+    <canvas id="bg-canvas"></canvas>
+    <div class="bg-vignette"></div>
+
+    <header class="nav">
+        <div class="container nav-inner">
+            <a href="index.html" class="brand">&lt;CODE<span class="dot">.</span>ARTI&gt;</a>
+            <nav class="nav-links">
+                <a href="index.html" class="active">الرئيسية</a>
+                <a href="courses.html">الكورسات</a>
+                <a href="portfolio.html">أعمالنا</a>
+                <a href="about.html">من نحن</a>
+                <a href="contact.html">تواصل معنا</a>
+            </nav>
+            <div class="nav-cta">
+                <a href="#register" class="btn btn-primary">سجّل الآن</a>
+                <button class="nav-toggle" aria-label="القائمة"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO -->
+        <section class="hero">
+            <div class="container hero-grid">
+                <div data-aos="fade-up">
+                    <div class="hero-tag"><span class="pulse"></span><span>ARTICODE ACADEMY — دفعة جديدة تبدأ قريباً</span></div>
+                    <h1>نتعلم الكود،<br><span class="grad-text">نبني المستقبل.</span></h1>
+                    <p class="lede">كورسات عملية في تطوير الويب، تطبيقات الموبايل، التصميم، مونتاج الفيديو، تحليل البيانات، والأمن السيبراني والذكاء الاصطناعي — بإشراف مباشر ومشاريع حقيقية تتضاف لبورتفوليوهك.</p>
+                    <div class="hero-actions">
+                        <a href="#register" class="btn btn-primary"><i class="fa-solid fa-bolt"></i> ابدأ رحلتك</a>
+                        <a href="courses.html" class="btn btn-ghost">تصفح الكورسات <i class="fa-solid fa-arrow-left"></i></a>
+                    </div>
+                    <div class="hero-stats">
+                        <div><strong>+120</strong><span>خريج ملتحق بالسوق</span></div>
+                        <div><strong>6</strong><span>مسارات تخصصية</span></div>
+                        <div><strong>4.9</strong><span>تقييم المتدربين</span></div>
+                    </div>
+                </div>
+
+                <div data-aos="fade-up" data-aos-delay="150">
+                    <div class="terminal glass">
+                        <div class="terminal-bar">
+                            <span class="tdot"></span><span class="tdot"></span><span class="tdot"></span>
+                            <span class="tfile">~/articode/terminal</span>
+                        </div>
+                        <div class="terminal-body">
+                            <div class="line"><span class="prompt">➜</span> <span class="comment"># من غير خبرة لحد أول مشروع حقيقي</span></div>
+                            <div class="line"><span class="prompt">➜</span> <span class="out">student.skills = []</span></div>
+                            <div class="line"><span class="prompt">➜</span> <span class="out">articode.enroll(student)</span></div>
+                            <div class="line"><span class="prompt">➜</span> <span class="out">// 12 أسبوع لاحقاً</span></div>
+                            <div class="line"><span class="prompt">➜</span> <span class="out">student.skills.length &gt; 0 // true</span></div>
+                            <div class="line" style="margin-top:18px;"><span class="prompt">➜</span> <span id="typed-line" class="out"></span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- WHY ARTICODE -->
+        <section class="section" id="why">
+            <div class="container">
+                <div class="section-head center" data-aos="fade-up">
+                    <div class="eyebrow" style="justify-content:center">ليه ARTICODE</div>
+                    <h2>تعلّم بطريقة قريبة من سوق الشغل فعلاً</h2>
+                </div>
+                <div class="grid grid-3">
+                    <div class="card glass" data-aos="fade-up">
+                        <div class="icon"><i class="fa-solid fa-diagram-project"></i></div>
+                        <h3>مشاريع حقيقية</h3>
+                        <p>كل مسار بينتهي بمشروع تقدر تحطه في بورتفوليوهك وتوريه لأصحاب الشغل.</p>
+                    </div>
+                    <div class="card glass" data-aos="fade-up" data-aos-delay="100">
+                        <div class="icon"><i class="fa-solid fa-user-tie"></i></div>
+                        <h3>مدربين من السوق</h3>
+                        <p>بيتعلموا منك ناس شغالين فعلاً في المجال ومعاهم خبرة عملية حقيقية.</p>
+                    </div>
+                    <div class="card glass" data-aos="fade-up" data-aos-delay="200">
+                        <div class="icon"><i class="fa-solid fa-headset"></i></div>
+                        <h3>متابعة ودعم مستمر</h3>
+                        <p>مجموعة دعم فني ومتابعة أول بأول لحد ما توصل لمستوى تشتغل بيه.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURED COURSES -->
+        <section class="section" id="featured-courses">
+            <div class="container">
+                <div class="section-head" data-aos="fade-up">
+                    <div class="eyebrow">المسارات</div>
+                    <h2>اختار المسار اللي يناسبك</h2>
+                </div>
+                <div class="grid grid-3">
+                    <div class="card glass" data-aos="fade-up">
+                        <div class="icon"><i class="fa-solid fa-code"></i></div>
+                        <h3>تطوير الويب</h3>
+                        <p>HTML, CSS, JavaScript وصولاً لبناء تطبيقات ويب متكاملة.</p>
+                        <a href="courses.html" class="card-link">التفاصيل <i class="fa-solid fa-arrow-left"></i></a>
+                    </div>
+                    <div class="card glass" data-aos="fade-up" data-aos-delay="100">
+                        <div class="icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                        <h3>تطبيقات الموبايل</h3>
+                        <p>بناء تطبيقات Android و iOS بلغة واحدة باستخدام Flutter.</p>
+                        <a href="courses.html" class="card-link">التفاصيل <i class="fa-solid fa-arrow-left"></i></a>
+                    </div>
+                    <div class="card glass" data-aos="fade-up" data-aos-delay="200">
+                        <div class="icon"><i class="fa-solid fa-brain"></i></div>
+                        <h3>الذكاء الاصطناعي والأمن السيبراني</h3>
+                        <p>أساسيات الـ AI وحماية الأنظمة من التهديدات الرقمية.</p>
+                        <a href="courses.html" class="card-link">التفاصيل <i class="fa-solid fa-arrow-left"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- STATS STRIP -->
+        <section class="container" data-aos="fade-up">
+            <div class="stat-strip">
+                <div><strong>6</strong><span>مسارات تخصصية</span></div>
+                <div><strong>+120</strong><span>خريج</span></div>
+                <div><strong>+40</strong><span>مشروع تخرج</span></div>
+                <div><strong>92%</strong><span>معدل الرضا</span></div>
+            </div>
+        </section>
+
+        <!-- REGISTER -->
+        <section class="section" id="register">
+            <div class="container">
+                <div class="two-col">
+                    <div data-aos="fade-up">
+                        <div class="eyebrow">التسجيل</div>
+                        <h2>جاهز تبدأ؟ سجّل بياناتك وهنتواصل معاك</h2>
+                        <p class="lede" style="margin-top:14px;">هنكلمك خلال 24 ساعة لتحديد المسار المناسب وموعد أقرب دفعة.</p>
+                    </div>
+                    <div class="glass form-wrap" data-aos="fade-up" data-aos-delay="100">
+                        <form id="register-form" novalidate>
+                            <div class="form-row">
+                                <div class="field">
+                                    <label for="reg-name">الاسم بالكامل</label>
+                                    <input type="text" id="reg-name" name="name" placeholder="اكتب اسمك بالكامل" required>
+                                </div>
+                                <div class="field">
+                                    <label for="reg-phone">رقم الهاتف</label>
+                                    <input type="tel" id="reg-phone" name="phone" placeholder="01xxxxxxxxx" required>
+                                </div>
+                                <div class="field" style="margin-bottom:20px;">
+                                    <label for="reg-course">العنوان</label>
+                                    <input type="text" id="reg-name" name="name" placeholder=" مكان اقامتك " required>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">سجّل الآن <i class="fa-solid fa-paper-plane"></i></button>
+                            <div id="register-status" class="form-status"></div>
+                            <div class="form-note">بياناتك بتتحفظ بأمان ومش هتتشارك مع أي جهة تالتة.</div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer-inc"></footer>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/footer.js"></script>
+</body>
+
+</html>
